@@ -1,0 +1,1 @@
+The checklist by default appears as soon as you enter the VAB. If it is too small or too large, you can edit the dimensions in the config. You can also toggle if the checklist appears automatically when entering the VAB by going into your difficulty setting.
